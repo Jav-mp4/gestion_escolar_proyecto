@@ -1,0 +1,15 @@
+
+XAMPP:
+cd /opt/lampp/
+sudo ./manager-linux-x64.run
+
+ANGULAR:
+ng serve -o
+
+PYTHON VENV:
+python3 -m venv gestion_escolar_escolar_api
+source gestion_escolar_api/bin/activate
+
+DJANGO:
+python manage.py runserver
+
