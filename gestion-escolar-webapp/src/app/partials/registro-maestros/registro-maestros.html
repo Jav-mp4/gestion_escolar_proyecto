@@ -105,6 +105,31 @@
         <div class="invalid-feedback">{{ errors.area_investigacion }}</div>
       }
 
+      
+      <div class="radio-campus">
+          <div class="row mt-3 mb-3">
+            <div class="form-group col-12">
+              <label class="title-campus" for="tipo_usuario">Selecciona las materias a impartir</label>
+            </div>
+        </div>
+        <mat-radio-group [(ngModel)]="maestro.campus" name="campus">
+          <mat-radio-button value="CU San Manuel">CU San Manuel</mat-radio-button>
+          <mat-radio-button value="CU 2">CU 2</mat-radio-button>  
+        </mat-radio-group>
+      </div>
+      @if (errors.campus) {
+        <div class="invalid-feedback">{{ errors.campus }}</div>
+      }
+
+      <mat-form-field class="mat-input" appearance="outline">
+        <mat-label>Sueldo estimado</mat-label>
+        <span matTextPrefix>$&nbsp;</span>
+        <input matInput type="number" [(ngModel)]="maestro.sueldo_estimado" name="sueldo_estimado" placeholder="Escribe saldo estimado">
+      </mat-form-field>
+      @if (errors.sueldo_estimado) {
+        <div class="invalid-feedback">{{ errors.sueldo_estimado }}</div>
+      }
+
       <!-- Sección de los checkbox para seleccionar las materias que imparte el maestro -->
       <div class="select-materias">
         <div class="row mt-3 mb-3">

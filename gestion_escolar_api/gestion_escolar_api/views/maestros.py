@@ -53,6 +53,8 @@ class MaestrosView(generics.CreateAPIView):
         maestro.cubiculo = request.data["cubiculo"]
         maestro.area_investigacion = request.data["area_investigacion"]
         maestro.materias_array = json.dumps(request.data["materias_array"])
+        maestro.campus = request.data["campus"]
+        maestro.sueldo_estimado = request.data["sueldo_estimado"]
         maestro.save()
 
         return Response({"message": "Maestro actualizado correctamente"}, status=status.HTTP_200_OK)
@@ -110,7 +112,9 @@ class MaestrosView(generics.CreateAPIView):
                                             rfc= request.data["rfc"].upper(),
                                             cubiculo= request.data["cubiculo"],
                                             area_investigacion= request.data["area_investigacion"],
-                                            materias_array = json.dumps(request.data["materias_array"]))
+                                            materias_array = json.dumps(request.data["materias_array"]),
+                                            campus = request.data["campus"],
+                                            sueldo_estimado = request.data["sueldo_estimado"])
             maestro.save()
             return Response({"Maestro creado con ID= ": maestro.id }, 201)
         return Response(user.errors, status=status.HTTP_400_BAD_REQUEST)

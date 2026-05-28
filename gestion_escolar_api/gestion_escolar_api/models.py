@@ -24,6 +24,8 @@ class Administradores(models.Model):
     ocupacion = models.CharField(max_length=255,null=True, blank=True)
     creation = models.DateTimeField(auto_now_add=True, null=True, blank=True)
     update = models.DateTimeField(null=True, blank=True)
+    horario = models.CharField(max_length=50, null=True, blank=True)
+    grado_academico = models.CharField(max_length=255, null=True, blank=True)
 
     def __str__(self):
         return "Perfil del admin "+self.user.first_name+" "+self.user.last_name
@@ -41,6 +43,8 @@ class Maestros(models.Model):
     materias_array = models.TextField(null=True, blank=True)
     creation = models.DateTimeField(auto_now_add=True, null=True, blank=True)
     update = models.DateTimeField(null=True, blank=True)
+    campus = models.CharField(max_length=50, null=True, blank=True)
+    sueldo_estimado = models.DecimalField(max_digits=10, decimal_places=2 , null=True, blank=True)
 
     def __str__(self):
         return "Perfil del maestro "+self.user.first_name+" "+self.user.last_name
@@ -57,3 +61,5 @@ class Alumnos(models.Model):
     ocupacion = models.CharField(max_length=255,null=True, blank=True)
     creation = models.DateTimeField(auto_now_add=True, null=True, blank=True)
     update = models.DateTimeField(null=True, blank=True)
+    direccion = models.CharField(max_length=255, null=True, blank=True)
+    sexo = models.CharField(max_length=50, null=True, blank=True)

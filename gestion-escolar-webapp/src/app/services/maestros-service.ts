@@ -40,6 +40,8 @@ export class MaestrosService {
       'rfc': '',
       'cubiculo': '',
       'area_investigacion': '',
+      'campus':'',
+      'sueldo_estimado':'',
       'materias_array': []
     }
 
@@ -104,6 +106,18 @@ export class MaestrosService {
     if(!this.validatorService.required(data["area_investigacion"])){
       error["area_investigacion"] = this.errorService.required;
     }
+
+    if(!this.validatorService.required(data["campus"])){
+      error["campus"] = this.errorService.required;
+    }
+
+
+    if(!this.validatorService.required(data["sueldo_estimado"])){
+      error["sueldo_estimado"] = this.errorService.required;
+    }else if (!this.validatorService.numeric(data["sueldo_estimado"])) {
+      error["sueldo_estimado"] = "El formato es solo números";
+    }
+
 
     if(!this.validatorService.required(data["materias_array"])){
       error["materias_array"] = "Debes seleccionar materias para poder registrarte";

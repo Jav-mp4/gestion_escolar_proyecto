@@ -31,8 +31,11 @@ export class AlumnosScreen implements OnInit, AfterViewInit {
     'fecha_nacimiento',
     'telefono',
     'ocupacion',
+    'direccion',
+    'sexo',
     'editar',
     'eliminar'
+
   ];
 
   dataSource = new MatTableDataSource<DatosAlumno>([]);

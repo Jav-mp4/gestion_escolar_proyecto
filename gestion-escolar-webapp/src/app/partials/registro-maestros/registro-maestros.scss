@@ -68,6 +68,27 @@
   gap: 0.5rem;
 }
 
+/* Título de campus */
+.title-campus {
+  font-size: 16px;
+  text-align: left;
+  font-family: Nexa;
+  letter-spacing: 2px;
+  color: #231F20;
+  opacity: 1;
+}
+
+/* Contenedor para radio button de materias */
+.radio-campus {
+  width: 100%;
+  padding-left: 2.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
 /* Estilo de los campos de formulario */
 mat-form-field {
   width: 90% !important;

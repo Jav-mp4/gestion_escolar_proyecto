@@ -87,10 +87,32 @@
 
       <mat-form-field class="mat-input" appearance="outline">
         <mat-label>Ocupación</mat-label>
-        <input matInput [(ngModel)]="admin.ocupacion" name="ocupacion" placeholder="Escribe ocupación del administrador">
+        <input matInput [(ngModel)]="admin.ocupacion" name="grado_academico" placeholder="Escribe ocupación del administrador">
       </mat-form-field>
       @if (errors.ocupacion) {
         <div class="invalid-feedback">{{ errors.ocupacion }}</div>
+      }
+
+      <mat-form-field class="mat-input" appearance="outline">
+        <mat-label>Horario</mat-label>
+        <mat-select [(ngModel)]="admin.horario">
+          @for (hor of horarios; track $index) {
+            <mat-option [value]="hor.viewValue">
+              {{hor.viewValue}}
+            </mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+      @if (errors.horario) {
+        <div class="invalid-feedback">{{ errors.horario }}</div>
+      }
+
+      <mat-form-field class="mat-input" appearance="outline">
+        <mat-label>Grado Académico</mat-label>
+        <input matInput [(ngModel)]="admin.grado_academico" name="grado academico" placeholder="Escribe grado academico del administrador">
+      </mat-form-field>
+      @if (errors.grado_academico) {
+        <div class="invalid-feedback">{{ errors.grado_academico }}</div>
       }
 
       <!-- En esta clase se definen los botones para guardar o actualizar el registro -->

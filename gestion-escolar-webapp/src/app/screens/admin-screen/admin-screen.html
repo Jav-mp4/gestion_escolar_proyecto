@@ -32,6 +32,8 @@
                 <th scope="col">Email</th>
                 <th scope="col">RFC</th>
                 <th scope="col">Ocupación</th>
+                <th scope="col">Horario</th>
+                <th scope="col">Grado academico</th>
                 <th scope="col" class="th-accion">Actualizar</th>
                 <th scope="col" class="th-accion">Eliminar</th>
               </tr>
@@ -44,6 +46,8 @@
                   <td>{{admin.user.email}}</td>
                   <td>{{admin.rfc}}</td>
                   <td>{{admin.ocupacion}}</td>
+                  <td>{{admin.horario}}</td>
+                  <td>{{admin.grado_academico}}</td>
                   <td class="td-editar"><i class="bi bi-pencil-square" (click)="goEditar(admin.id)"></i></td>
                   <td class="td-eliminar"><i class="bi bi-trash3-fill" (click)="delete(admin.id)"></i></td>
                 </tr>

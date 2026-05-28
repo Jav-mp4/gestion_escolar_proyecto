@@ -36,6 +36,8 @@ export class MaestrosScreen implements OnInit{
     'rfc',
     'cubiculo',
     'area_investigacion',
+    'campus',
+    'sueldo_estimado',
     'editar',
     'eliminar'
   ];
